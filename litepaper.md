@@ -16,6 +16,12 @@ A decentralized Search Engine for IPFS and Filecoin.
 - We use frontend which can be hosted on IPFS, so everyone can assess them easily. And other develops can design and write their own frontend UX.
 
 ## Prototype and a Minimum Viable Product
-- the alpha v0.2.0 version of the MVP/demo is here:  https://dweb-search.on.fleek.co/
-- code is here: https://github.com/anwen/dweb-searcher/
+- The alpha v0.2.0 version of the MVP/demo is here:  https://dweb-search.on.fleek.co/
+- Code is here: https://github.com/anwen/dweb-searcher/
+
+## Service implementation
+- A simple and full implementation of the Service is done. But more features will be added.
+- Anyone insert/query the meta information. (we don't offer the comment api)   If anyone want to comment about the metadata, they can use: https://github.com/anwen/dweb-search/discussions .
+- The incentive APIs is implemented. People can add wallets in the metadata, we support Filecoin-qrcode, likecoin-web2, the API which wikipedia is using.  We will support more APIs in the future.
+
 
