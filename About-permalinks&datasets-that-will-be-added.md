@@ -11,3 +11,6 @@ TODO:
 - more content on Matters
 - import a ipfs-search snapshot made by ipfs-search team: https://github.com/ipfs-search/ipfs-search/issues/183
 - promote the metadata of of data which stored using filecoin deals.
+
+
+Free snapshot will coming soon!
