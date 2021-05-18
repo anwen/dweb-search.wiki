@@ -12,8 +12,12 @@ A decentralized Search Engine for IPFS and Filecoin.
 - Many creators are not fimilar with new technology such IPFS, they need someone help them solve these problem.
 
 ## Technical selection
-- We use python and mongodb as backend, code is open-sourced and all the metadatas are exported as jsonl file so that everyone can use them to build a dweb-search-engine again.
+- We use python and mongodb as backend. We use tornado(a asynchronous web framework) and motorengine/motor as the asynchronous database driver.
+- Code is open-sourced and all the metadatas are exported as jsonl file so that everyone can use them to build a dweb-search-engine again.
+- We use and extend https://jsonfeed.org/ specification in API, so every search API is a valid json-feed(silimar to RSS) with licence and  wallet info.
 - We use frontend which can be hosted on IPFS, so everyone can assess them easily. And other develops can design and write their own frontend UX.
+- We use tags and titles to search data in mongodb, elasticSearch will be supported too.
+
 
 ## Prototype and a Minimum Viable Product
 - The alpha v0.2.0 version of the MVP/demo is here:  https://dweb-search.on.fleek.co/
