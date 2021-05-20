@@ -13,6 +13,25 @@ A month ago, before I start developing Dweb Search(a dweb search engine for ipfs
 - I am not sure if it will success, but i think it worth to try. At least, we have more and more dweb tools/protocols and genius.
 
 # What are needed when creating a dweb search engine
-- open source and open data. (Made it already)
+- open source and open data so any can fork&cooperate easily. (Made a first step already)
 - more data/links in ipfs/filecoin. (I am keeping collecting ipfs resources, I am focus on arxiv-ipfs, blogs-to-ipfs, and filecoin-metadata)
-- a clear spec of metadata.
+- a clear spec of metadata(I will write it in detail). we extend [json-feed](https://jsonfeed.org/), we have `license` `wallet` field now.
+- a strong community of creators and curators. (I'm build one.)
+
+## What are the licences and the difference with NFT?
+- For me, NFT is a unclear kind of licence. For example:  [(UN)LOCKED: Memories of Wuhan](https://qiwa.re/scale/wuhan/) is a NFT and open-access pdf in ipfs, if you buy the NFT, their licence: `NFT Token holders can: • create derivatives of the work (printed editions, translations,
+etc) • transfer or sell the token with these additions • issue new tokens based on the derivatives`
+- I am also creating a lot of licence, which extend Creative Commons with incentive mechanism. (Still in survey stage)
+- All data/links in the search engine will has a licence. Many of them will have web3 wallet.
+
+## What are people really needed?
+- What does Authors and Creators need? They need readers and supporters. And?
+- What does explorers/readers/users need?  Good articles/works. Good UX. And?
+- What is the most exciting feature?  For me, it is web3-donate and semantic-search. What about others' demand?
+
+## References
+- I forget a lot of links, I will append them and more links which inspire me.
+- [Dweb Articles](https://hacks.mozilla.org/category/dweb/)
+
+
+ 
