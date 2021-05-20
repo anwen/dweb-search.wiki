@@ -2,6 +2,8 @@
 
 You can directly read them on https://dweb-search.on.fleek.co/ too.
 
+You can also read my article: [research before the product](https://github.com/anwen/dweb-search/wiki/research-before-the-product)
+
 ### Motivations and the problems we are solving
 - A lot of webpage/datasets on ipfs&filecoin lack metadata, thus it's not easy for them to be searched and used.
 - An open and decentralized web is in need for more and more people, so we need to design a search engine that supports web3 rss and web3 Creative Commons licence and other standards which has better decentralized features and incentive mechanism.
