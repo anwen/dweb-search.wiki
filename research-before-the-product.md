@@ -12,7 +12,7 @@ A month ago, before I start developing Dweb Search(a dweb search engine for ipfs
 - There are many similar words related to dweb. Such as [web3](https://blockchainhub.net/web3-decentralized-web/), [indieweb](https://indieweb.org/), [getdweb](https://getdweb.net/). For me, dweb = semantic web + openweb(clear licence) + web3(defi+DAO) + many decentralized technology&protocols + AI-with-open-data-and-source.
 - I am not sure if it will success, but i think it worth to try. At least, we have more and more dweb tools/protocols and genius.
 
-# What are needed when creating a dweb search engine
+## What are needed when creating a dweb search engine
 - open source and open data so any can fork&cooperate easily. (Made a first step already)
 - more data/links in ipfs/filecoin. (I am keeping collecting ipfs resources, I am focus on arxiv-ipfs, blogs-to-ipfs, and filecoin-metadata)
 - a clear spec of metadata(I will write it in detail). we extend [json-feed](https://jsonfeed.org/), we have `license` `wallet` field now.
