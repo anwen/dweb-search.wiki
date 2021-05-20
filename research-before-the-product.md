@@ -16,6 +16,7 @@ A month ago, before I start developing Dweb Search(a dweb search engine for ipfs
 - open source and open data so any can fork&cooperate easily. (Made a first step already)
 - more data/links in ipfs/filecoin. (I am keeping collecting ipfs resources, I am focus on arxiv-ipfs, blogs-to-ipfs, and filecoin-metadata)
 - a clear spec of metadata(I will write it in detail). we extend [json-feed](https://jsonfeed.org/), we have `license` `wallet` field now.
+- new protocols such web3 rss we are developing.
 - a strong community of creators and curators. (I'm build one.)
 
 ## What are the licences and the difference with NFT?
@@ -28,6 +29,14 @@ etc) • transfer or sell the token with these additions • issue new tokens ba
 - What does Authors and Creators need? They need readers and supporters. And?
 - What does explorers/readers/users need?  Good articles/works. Good UX. And?
 - What is the most exciting feature?  For me, it is web3-donate and semantic-search. What about others' demand?
+
+## the relation of dweb search engine and decentralized content communities?
+- We talk a lot with a decentralized content communities. We will start with rss and licence.
+- Creating a modern forum is still hard. People still use tools such as discord/clubhouse (they are cool but not cool enough).
+- We are cooperate with a team focus VR-content-communtiy based on mozilla hubs. 
+- We like indie-blogs and RSS. We will support and serve more for authors. New RSS will be better than SNS this time.
+- Some forum are based on ActivityPub, some support webmonetization, some are exploring all kinds of donate-button, some are trying to do better on better recommender systems. We will help discover what is cool for a future content-conmunity.
+
 
 ## References
 - I forget a lot of links, I will append them and more links which inspire me.
