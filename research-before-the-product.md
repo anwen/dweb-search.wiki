@@ -1,4 +1,4 @@
-A month ago, before I start developing Dweb Search(a dweb search engine for ipfs&filecoin), I did some research, searched a lot of information, and thought, wandered, surveyed in a wide range. But I didn't write them down. Below is a summary of those works which still in my memory. I will start with some questions.
+A month ago, before I start developing Dweb Search(a dweb search engine for ipfs&filecoin), I did some research, searched a lot of information, and thought, wandered, surveyed in a wide range. But I didn't write them down. Below is a summary of those works which still in my memory. I will start with some questions. 
 
 ## How to store the metadata of data and creative works?
 - Firstly, I think we should store metadata with the data itself, make it a self-describing file. But sometimes we didn't do that. What a pity. People didn't write all the metadata in their html/zip/jpg... Sometimes the title info is not in the data too. I like semantic web(the original meaning of web3.0), but people are lazy and lack of incentive mechanism, life is short. Should we use json-ld&ipld as metadata, or just a json file?
@@ -9,7 +9,8 @@ A month ago, before I start developing Dweb Search(a dweb search engine for ipfs
 ## What is dweb? Why dweb matters? Will it success?
 - [Introducing the Dweb](ipfs://bafybeifz3n2rkicfh5dfrz7rcm2yfirztu6jgjjpgqrohckw7qsfmdriyi/) (I pin add this webpage to ipfs)
 - The ipfs/filecoin search engine can be a product of a web2.0 company. But it's not cool(no explanation) for me and the world.   
-- There are many similar words related to dweb. Such as [web3](https://blockchainhub.net/web3-decentralized-web/), [indieweb](https://indieweb.org/), [getdweb](https://getdweb.net/). For me, dweb = semantic web + openweb(clear licence) + web3(defi+DAO) + many decentralized technology&protocols + AI-with-open-data-and-source.
+- There are many similar words related to dweb. Such as [web3](https://blockchainhub.net/web3-decentralized-web/), [indieweb](https://indieweb.org/), [getdweb](https://getdweb.net/), [redecentralize](https://redecentralize.org/), 
+- For me, dweb = semantic web + openweb(clear licence) + web3(defi+DAO) + many decentralized technology&protocols + AI-with-open-data-and-source.
 - I am not sure if it will success, but i think it worth to try. At least, we have more and more dweb tools/protocols and genius.
 
 ## What are needed when creating a dweb search engine
@@ -37,10 +38,36 @@ etc) • transfer or sell the token with these additions • issue new tokens ba
 - We like indie-blogs and RSS. We will support and serve more for authors. New RSS will be better than SNS this time.
 - Some forum are based on ActivityPub, some support webmonetization, some are exploring all kinds of donate-button, some are trying to do better on better recommender systems. We will help discover what is cool for a future content-conmunity.
 
+# How will the project related to filecoin more?
+- We tried to find good ways to promote clients add metadata in dweb search engine we are building, we will make some airdrop for those who help add metadata.  And if metadata is added, the miner who store the data maybe will got retrieval rewards from users.
+- We will also add the dweb search engine db dump(jsonl format) to filecoin too. We accept donation for these deals (maybe we should apply for filecoin-plus datacap).
+- The keypoint is how to make the dweb search engine more and more useful. I have friends who are in AI research area. I will make investigations with them.
+- As the filecoin is promote the usage of NFT, the search engine will also consider add Filecoin-NFT in the search result.
+- The search engile will add deal-related API too.
+
+
+## Recent Advances in Deep Search Engine: An Overview
+This is the title of peper I maybe I will use.
+### Introduction
+### Related works
+### Recent Advances
+
+
+
 
 ## References
 - I forget a lot of links, I will append them and more links which inspire me.
 - [Dweb Articles](https://hacks.mozilla.org/category/dweb/)
-
-
+- [IPFS - Content Addressed, Versioned, P2P File System](https://arxiv.org/abs/1407.3561)
+- [Decentralized Search on Decentralized Web](https://arxiv.org/abs/1809.00939)
+- [Description of the YaCy Distributed Web Search Engine](https://www.esat.kuleuven.be/cosic/publications/article-2459.pdf)
+- [Decentralized Search on Decentralized Web](https://arxiv.org/pdf/1809.00939.pdf)
+- [Framework for a Decentralized Web](https://ieeexplore.ieee.org/abstract/document/9315032)
+- [Web 3.0: The Decentralized Web Blockchain networks and Protocol Innovation](https://ieeexplore.ieee.org/abstract/document/8441990)
+- [Semantic Web and Peer-to-Peer: Decentralized Management and Exchange of Knowledge and Information](https://link.springer.com/book/10.1007%2F3-540-28347-1)
+- [The Web Browser as Distributed Application Server: Towards Decentralized Web Applications in the Edge](https://dl.acm.org/doi/abs/10.1145/3301418.3313938)
+- [Searching Ethics: The Role of Search Engines in the Construction and Distribution of Knowledge](https://link.springer.com/chapter/10.1007%2F978-3-540-75829-7_5)
+- [alternative-internet](https://github.com/redecentralize/alternative-internet)
+- []()
+- []()
  
