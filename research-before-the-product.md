@@ -21,10 +21,9 @@ A month ago, before I start developing Dweb Search(a dweb search engine for ipfs
 - a strong community of creators and curators. (I'm build one.)
 
 ## What are the data licences and the difference with NFT?
-- If you add metadata, there is a `licence` field you must fill, we will support all kind of licences such as Creative Commons and we will extend Creative Commons.
-- For me, NFT is a unclear kind of licence. For example:  [(UN)LOCKED: Memories of Wuhan](https://qiwa.re/scale/wuhan/) is a NFT and open-access pdf in ipfs, if you buy the NFT, their licence: `NFT Token holders can: • create derivatives of the work (printed editions, translations,
-etc) • transfer or sell the token with these additions • issue new tokens based on the derivatives`
-- I am also creating a lot of licence, which extend Creative Commons with incentive mechanism. (Still in survey stage)
+- If you add metadata, there is a `licence` field you must fill, we will support all kind of licences such as [Creative Commons](https://creativecommons.org/) and we will extend Creative Commons.
+- For me, NFT is a kind of licence. For example:  [(UN)LOCKED: Memories of Wuhan](https://qiwa.re/scale/wuhan/) is a NFT and open-access pdf in ipfs, if you buy the NFT, their licence: `NFT Token holders can: • create derivatives of the work (printed editions, translations, etc) • transfer or sell the token with these additions • issue new tokens based on the derivatives`
+- I am also creating a lot of licences, which extend Creative Commons with incentive mechanism. (Still in survey stage)
 - All data/links in the search engine will has a licence. Many of them will have web3 wallet.
 
 ## What are people really needed?
@@ -33,27 +32,25 @@ etc) • transfer or sell the token with these additions • issue new tokens ba
 - What is the most exciting feature?  For me, it is web3-donate and semantic-search. What about others' demand?
 
 ## the relation of dweb search engine and decentralized content communities?
-- We talk a lot with a decentralized content communities. We will start with rss and licence.
-- Creating a modern forum is still hard. People still use tools such as discord/clubhouse (they are cool but not cool enough).
+- We talk a lot with decentralized content communities. We will start with rss and licence.
+- Creating a web3 forum(content communities) is still hard for some curators. People still use tools such as discord/clubhouse (they are cool but not cool enough).
 - We are cooperate with a team focus VR-content-communtiy based on mozilla hubs. 
-- We like indie-blogs and RSS. We will support and serve more for authors. New RSS will be better than SNS this time.
-- Some forum are based on ActivityPub, some support webmonetization, some are exploring all kinds of donate-button, some are trying to do better on better recommender systems. We will help discover what is cool for a future content-conmunity.
+- We like indie-blogs and RSS. We will support and serve more for authors. New RSS and [jamstack](https://jamstack.org/) could be better than SNS this time.
+- Some forums are based on [ActivityPub](https://www.w3.org/TR/activitypub/), [ssb](https://scuttlebot.io/), [OrbitDB](https://orbitdb.org/), [dfinity](https://dfinity.org/), some pursuit [webmonetization](https://webmonetization.org/) and [webmention](https://webmention.io/), some are exploring all kinds of web3-donate-button, some are trying to do better on [Decentralized Recommender Systems](https://arxiv.org/abs/1503.01647). We will help discover and co-build what is cool for the future content-conmunities.
 
 # How will the project related to filecoin more?
-- We tried to find good ways to promote clients add metadata in dweb search engine we are building, we will make some airdrop for those who help add metadata.  And if metadata is added, the miner who store the data maybe will got retrieval rewards from users.
-- We will also add the dweb search engine db dump(jsonl format) to filecoin too. We accept donation for these deals (maybe we should apply for filecoin-plus datacap).
-- The keypoint is how to make the dweb search engine more and more useful. I have friends who are in AI research area. I will make investigations with them.
-- As the filecoin is promote the usage of NFT, the search engine will also consider add Filecoin-NFT in the search result.
-- The search engile will add deal-related API too.
+- We tried to find good ways to promote clients add metadata in dweb search engine we are building, we will make some airdrop for those who help add metadata with the granted tokens.  And if metadata is added, the miner who store the data maybe will got retrieval rewards from users. The dweb search engine could be a Dapp for [Filecoin Retrieval Market](https://spec.filecoin.io/systems/filecoin_markets/retrieval_market/)
+- We will also add the dweb search engine db dump(jsonl format) to filecoin too. Maybe we should apply for [filecoin-plus](http://plus.fil.org/) datacap.
+- The keypoint is how to make the dweb search engine(and dweb data) more and more useful and stable. I will try if we can cooperate with the teams in [slingshot](https://slingshot.filecoin.io/). And we are also help to store data in filecoin for longer time. [Discussion about maximum sector lifetime extending](https://github.com/filecoin-project/FIPs/issues/54)(My issue about extending deals for more 5 years, Juan Benet is also in this discussion.)
+- As the filecoin is promote the usage of [NFT.storage](http://nft.storage/), the search engine will also consider add Filecoin-NFT in the search result.
+- The search engile has been added deal-related API too, some of the tokens will used to keep storing data in filecoin. And we will also explore if [](https://webmonetization.org/) is suitable.
 
 
 ## Recent Advances in Deep Search Engine: An Overview
-This is the title of peper I maybe I will use.
+This is the title of peper I maybe I will use in the future. Above are some materials I will use.
 ### Introduction
 ### Related works
 ### Recent Advances
-
-
 
 
 ## References
@@ -69,6 +66,13 @@ This is the title of peper I maybe I will use.
 - [The Web Browser as Distributed Application Server: Towards Decentralized Web Applications in the Edge](https://dl.acm.org/doi/abs/10.1145/3301418.3313938)
 - [Searching Ethics: The Role of Search Engines in the Construction and Distribution of Knowledge](https://link.springer.com/chapter/10.1007%2F978-3-540-75829-7_5)
 - [alternative-internet](https://github.com/redecentralize/alternative-internet)
-- [](http://brewster.kahle.org/2015/08/11/locking-the-web-open-a-call-for-a-distributed-web-2/)
+- [Locking the Web Open: A Call for a Decentralized Web](http://brewster.kahle.org/2015/08/11/locking-the-web-open-a-call-for-a-distributed-web-2/)
+- [Locking the Web Open, a Call for a Distributed Web](https://blog.archive.org/2015/02/11/locking-the-web-open-a-call-for-a-distributed-web/)
+- [Locking the Web open: Why we need to rethink the World Wide Web](https://thenextweb.com/news/locking-the-web-open-why-we-need-to-rethink-the-world-wide-web)
+- [Want to help build a distributed web?](https://blog.archive.org/2012/02/15/want-to-help-build-a-distributed-web/)
+- [Siteless Website Possible? If bittorrent is a fileserver without a server, what about a website without a site?](https://blog.archive.org/2012/10/22/siteless-website-possible-if-bittorrent-is-a-fileserver-without-a-server-what-about-a-website-without-a-site/)
+- [Filecoin Research | Discovering the predicates that enable Filecoin.](https://research.filecoin.io/)
+- [Stanford Seminar - Locking the Web Open--a Call for a New, Decentralized Web](https://www.youtube.com/watch?v=ZUEWC6dUScQ)
 - []()
+
  
