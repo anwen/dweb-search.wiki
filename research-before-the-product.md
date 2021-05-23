@@ -20,7 +20,8 @@ A month ago, before I start developing Dweb Search(a dweb search engine for ipfs
 - new protocols such web3 rss we are developing.
 - a strong community of creators and curators. (I'm build one.)
 
-## What are the licences and the difference with NFT?
+## What are the data licences and the difference with NFT?
+- If you add metadata, there is a `licence` field you must fill, we will support all kind of licences such as Creative Commons and we will extend Creative Commons.
 - For me, NFT is a unclear kind of licence. For example:  [(UN)LOCKED: Memories of Wuhan](https://qiwa.re/scale/wuhan/) is a NFT and open-access pdf in ipfs, if you buy the NFT, their licence: `NFT Token holders can: • create derivatives of the work (printed editions, translations,
 etc) • transfer or sell the token with these additions • issue new tokens based on the derivatives`
 - I am also creating a lot of licence, which extend Creative Commons with incentive mechanism. (Still in survey stage)
@@ -68,6 +69,6 @@ This is the title of peper I maybe I will use.
 - [The Web Browser as Distributed Application Server: Towards Decentralized Web Applications in the Edge](https://dl.acm.org/doi/abs/10.1145/3301418.3313938)
 - [Searching Ethics: The Role of Search Engines in the Construction and Distribution of Knowledge](https://link.springer.com/chapter/10.1007%2F978-3-540-75829-7_5)
 - [alternative-internet](https://github.com/redecentralize/alternative-internet)
-- []()
+- [](http://brewster.kahle.org/2015/08/11/locking-the-web-open-a-call-for-a-distributed-web-2/)
 - []()
  
