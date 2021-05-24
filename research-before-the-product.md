@@ -1,6 +1,6 @@
-A month ago, before I start developing Dweb Search(a dweb search engine for IPFS&filecoin), I did some research, searched a lot of information, and thought, wandered, surveyed in a wide range. But I didn't write them down. Below is a summary of those works which still in my memory. I will start with some questions. 
+One month ago, before I start developing Dweb Search(a dweb search engine for IPFS&filecoin), I did some research about this subject. I browsed through a lot of online information, and took some deep thought, and I also surveyed in a wide range of aspects. But I didn't write them down then. Below is a summary of those works still in my memory. I'll start with some questions. 
 
-## How to store the metadata of data and creative works?
+## How to store the metadata of datasets and creative works?
 - Firstly, I think we should store metadata with the data itself, make it a self-describing file. But sometimes we didn't do that. What a pity. People didn't write all the metadata in their html/zip/jpg... Sometimes the title info is not in the data too. I like semantic web(the original meaning of web3.0), but people are lazy and lack incentive mechanisms, life is short. Should we use json-ld&ipld as metadata, or just a json file?
 - 2, the world is changing, so is the metadata of data. How should we store them dynamically? For IPFS, we can store a json in the dir and use IPNS and write the IPNS-hash in the json too. What about the filecoin? There is a `Label` field in the deal-msg, some write IPFS-hash, some store a json in it.  There is slingshot project. But people write their docs and file-split&merge-method without a standard. Writing the metadata in filecoin-chain is an idea. But maybe we will wait for a long time.  I used to discuss this problem with protocol lab [in slack](https://filecoinproject.slack.com/archives/G01KU7G441Y/p1614703834402600), but it seems there is a misunderstanding of the meaning of metadata.   I also talked with the [ISCN](https://iscn.io/) team, they plan to store the metadata as ipld in likecoin-chain(based on cosmos-sdk), I will try it too.  The tmp solution is a traditional db and offers the db dump as jsonl (similar to Wikipedia do). 
 - 3, I'm also observing what is happening about  NFT.  https://nft.storage/ still use eth to store title as basic metadata.  
@@ -12,32 +12,33 @@ A month ago, before I start developing Dweb Search(a dweb search engine for IPFS
 - There are many similar words related to dweb. Such as [web3](https://blockchainhub.net/web3-decentralized-web/), [indieweb](https://indieweb.org/), [getdweb](https://getdweb.net/), [redecentralize](https://redecentralize.org/), 
 - For me, dweb = semantic web + openweb(clear licence) + web3(defi+DAO) + many decentralized technology&protocols + AI-with-open-data-and-source.
 - I am not sure if it will succeed, but I think it worth trying. At least, we have more and more Dweb tools/protocols and genius. I
-## What is needed when creating a Dweb search engine
+
+## What needs to be considered when creating a Dweb search engine
 - open-source and open data so any can fork&cooperate easily. (Made the first step already)
 - more data/links in IPFS/filecoin. (I am keeping collecting IPFS resources, I am focusing on arxiv-ipfs, blogs-to-ipfs, and filecoin-metadata)
 - a clear spec of metadata(I will write it in detail). we extend [json-feed](https://jsonfeed.org/), we have `license` `wallet` field now.
 - new protocols such web3 RSS we are developing.
 - a strong community of creators and curators. (I'm building one.)
 
-## What are the data licenses and the difference with NFT?
+## What are the data licenses and their difference with NFT?
 - If you add metadata, there is a `license` field you must fill, we will support all kind of licenses such as [Creative Commons](https://creativecommons.org/) and we will extend Creative Commons.
 - For me, NFT is a kind of licence. For example: [(UN)LOCKED: Memories of Wuhan](https://qiwa.re/scale/wuhan/) is an NFT and open-access pdf in IPFS, if you buy the NFT, their license: `NFT Token holders can: • create derivatives of the work (printed editions, translations, etc) • transfer or sell the token with these additions • issue new tokens based on the derivatives`
 - I am also creating a lot of licenses, which extend Creative Commons with incentive mechanism. (Still in survey stage)
 - All data/links in the search engine will have a license. Many of them will have web3 wallet.
 
-## What are people needed?
-- What is needed by Authors and Creators? They need readers and supporters. And?
-- What is needed by explorers/readers/users?  Good articles/works. Good UX. And?
+## What do people need?
+- What is in need by Authors and Creators? They need readers and supporters. And?
+- What is in need by explorers/readers/users?  Good articles/works. Good UX. And?
 - What is the most exciting feature?  For me, it is web3-donate and semantic-search. What about others' demands?
 
-## the relation of dweb search engine and decentralized content communities?
+## The relationship between dweb search engine and decentralized content communities?
 - We talk a lot with decentralized content communities. We will start with rss and license.
 - Creating a web3 forum(content communities) is still hard for some curators. People still use tools such as discord/clubhouse (they are cool but not cool enough).
 - We are cooperating with a team focus VR-content-community based on mozilla hubs. 
 - We like indie blogs and RSS. We will support and serve more authors. New RSS and [jamstack](https://jamstack.org/) could be better than SNS this time.
 - Some forums are based on [ActivityPub](https://www.w3.org/TR/activitypub/), [ssb](https://scuttlebot.io/), [OrbitDB](https://orbitdb.org/), [dfinity](https://dfinity.org/), some pursuit [webmonetization](https://webmonetization.org/) and [webmention](https://webmention.io/), some are exploring all kinds of web3-donate-button, some are trying to do better on [Decentralized Recommender Systems](https://arxiv.org/abs/1503.01647). We will help discover and co-build what is cool for the future content-conmunities.
 
-# How will the project relate to filecoin more?
+## How does the project relate to filecoin?
 - We tried to find good ways to promote clients add metadata in the dweb search engine we are building, we will make some airdrop for those who help add metadata with the granted tokens.  And if metadata is added, the miner who stores the data maybe will get retrieval rewards from users. The dweb search engine could be a Dapp for [Filecoin Retrieval Market](https://spec.filecoin.io/systems/filecoin_markets/retrieval_market/)
 - We will also add the dweb search engine db dump(jsonl format) to filecoin. Maybe we should apply for [filecoin-plus](http://plus.fil.org/) data-cap.
 - The key point is how to make the dweb search engine(and dweb data) more and more useful and stable. I will try if we can cooperate with the teams in [slingshot](https://slingshot.filecoin.io/). And we are also helping to store data in filecoin for a longer time. [Discussion about maximum sector lifetime extending](https://github.com/filecoin-project/FIPs/issues/54)(My issue about extending deals for more than 5 years, Juan Benet is also in this discussion.)
@@ -46,11 +47,10 @@ A month ago, before I start developing Dweb Search(a dweb search engine for IPFS
 
 
 ## Recent Advances in Deep Search Engine: An Overview
-This is the title of paper I maybe I will use in the future. Above are some materials I will use.
+This is the title of a paper maybe I will use in the future. The above are some materials I will include.
 ### Introduction
 ### Related works
 ### Recent Advances
-
 
 ## References
 - I forget a lot of links, I will append them and more links that inspire me.
