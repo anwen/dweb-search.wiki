@@ -1,24 +1,24 @@
 One month ago, before I start developing Dweb Search(a dweb search engine for IPFS&filecoin), I did some research about this subject. I browsed through a lot of online information, and took some deep thought, and I also surveyed in a wide range of aspects. But I didn't write them down then. Below is a summary of those works still in my memory. I'll start with some questions. 
 
-## How to store the metadata of datasets and creative works?
-- Firstly, I think we should store metadata with the data itself, make it a self-describing file. But sometimes we didn't do that. What a pity. People didn't write all the metadata in their html/zip/jpg... Sometimes the title info is not in the data too. I like semantic web(the original meaning of web3.0), but people are lazy and lack incentive mechanisms, life is short. Should we use json-ld&ipld as metadata, or just a json file?
-- 2, the world is changing, so is the metadata of data. How should we store them dynamically? For IPFS, we can store a json in the dir and use IPNS and write the IPNS-hash in the json too. What about the filecoin? There is a `Label` field in the deal-msg, some write IPFS-hash, some store a json in it.  There is slingshot project. But people write their docs and file-split&merge-method without a standard. Writing the metadata in filecoin-chain is an idea. But maybe we will wait for a long time.  I used to discuss this problem with protocol lab [in slack](https://filecoinproject.slack.com/archives/G01KU7G441Y/p1614703834402600), but it seems there is a misunderstanding of the meaning of metadata.   I also talked with the [ISCN](https://iscn.io/) team, they plan to store the metadata as ipld in likecoin-chain(based on cosmos-sdk), I will try it too.  The tmp solution is a traditional db and offers the db dump as jsonl (similar to Wikipedia do). 
-- 3, I'm also observing what is happening about  NFT.  https://nft.storage/ still use eth to store title as basic metadata.  
-- 4, a consistent source of funding?  https://rarible.medium.com/meet-metadata-guardians-trying-to-make-your-nft-collection-available-100-years-from-now-60a18baeed6c  `One option suggested by Sam Williams, CEO of Arweave, is to create a protocol that generates interest. That interest, he argues, will help to pay for storage costs and incentivize other users to help preserve the metadata.` This is similar with my idea.   One of my protocol is that: open source&data search engines add payment/donate-address of the data/works, if people pay or donate (this info can be write in chains too), the search engine can add it as a factor of the data score/ranking. And the owner may donate some tokens to the search engine.  Will it consistent?
+## How to store the metadata of datasets & creative works?
+- Firstly, I think we should store metadata together with the data itself, making it a self-descriptive file. But most of the time people didn't write all the metadata in their html/zip/jpg... Sometimes even the title info is not stored in the data. Semantic web(the original meaning of web3.0)is better in many ways, but people are lazy by nature and nowadays' web lacks effective incentive mechanisms, after all life is short;). Should we use json-ld&ipld as metadata, or just a json file?
+- 2nd, the metadata of data may change over time. How should we store them dynamically? In IPFS, we can store a json in the dir, use IPNS and write the IPNS-hash in the json. What about in filecoin? There is a `Label` field in the deal-msg, some people write IPFS-hash, some store a json. In slingshot project, people write their docs and file-split&merge-method without a unified standard. Writing dynamic metadata in filecoin could be a long-term solution. I used to discuss this problem with some protocol lab members[in slack](https://filecoinproject.slack.com/archives/G01KU7G441Y/p1614703834402600)--the tmp solution is a traditional db with the db dump as jsonl (similar to what Wikipedia does).  I also talked with the [ISCN](https://iscn.io/) team, who plan to store the metadata as ipld in likecoin-chain(based on cosmos-sdk), and I will try it too.
+- 3rd, I also keep an eye on the practice adopted in NFT.  https://nft.storage/ uses eth to store title as basic metadata.  
+- 4th, <https://rarible.medium.com/meet-metadata-guardians-trying-to-make-your-nft-collection-available-100-years-from-now-60a18baeed6c>  `One option suggested by Sam Williams, CEO of Arweave, is to create a protocol that generates interest. That interest, he argues, will help to pay for storage costs and incentivize other users to help preserve the metadata.` This is similar to my idea.   One of my design is that: open-source&open-data search engines allow to add payment/donate-address of the data/works, so if people pay or donate some tokens, the search engine can add this payment/donation as a ranking factor. The owner can also donate some tokens to the search engine.  Will this consistent source of funding makes the metadata live longer? 
 
 ## What is Dweb? Why Dweb matters? Will it succeed?
-- [Introducing the Dweb](ipfs://bafybeifz3n2rkicfh5dfrz7rcm2yfirztu6jgjjpgqrohckw7qsfmdriyi/) (I pin add this webpage to IPFS)
-- The IPFS/filecoin search engine can be a product of a web2.0 company. But it's not cool(no explanation) for me and the world.   
+- [Introducing the Dweb](ipfs://bafybeifz3n2rkicfh5dfrz7rcm2yfirztu6jgjjpgqrohckw7qsfmdriyi/) (I `ipfs pin add` this webpage to IPFS)
+- The IPFS/filecoin search engine can be a product of a web2.0 company. But it's not cool and not decentralized enough.   
 - There are many similar words related to dweb. Such as [web3](https://blockchainhub.net/web3-decentralized-web/), [indieweb](https://indieweb.org/), [getdweb](https://getdweb.net/), [redecentralize](https://redecentralize.org/), 
-- For me, dweb = semantic web + openweb(clear licence) + web3(defi+DAO) + many decentralized technology&protocols + AI-with-open-data-and-source.
-- I am not sure if it will succeed, but I think it worth trying. At least, we have more and more Dweb tools/protocols and genius. I
+- For me, dweb = semantic web + openweb(clear license) + web3(defi+DAO) + many decentralized tech&protocols + AI-with-open-data-and-source.
+- Whether it will succeed or not, it's worth trying for me. At least, we have more and more Dweb tools/protocols and developers with expertise in this.
 
 ## What needs to be considered when creating a Dweb search engine
-- open-source and open data so any can fork&cooperate easily. (Made the first step already)
-- more data/links in IPFS/filecoin. (I am keeping collecting IPFS resources, I am focusing on arxiv-ipfs, blogs-to-ipfs, and filecoin-metadata)
-- a clear spec of metadata(I will write it in detail). we extend [json-feed](https://jsonfeed.org/), we have `license` `wallet` field now.
-- new protocols such web3 RSS we are developing.
-- a strong community of creators and curators. (I'm building one.)
+- open-source and open-data so anyone can fork&cooperate easily. (Done already)
+- more data/links in IPFS/filecoin. (I am collecting IPFS resources, focusing on arxiv-ipfs, blogs-to-ipfs, and filecoin-metadata)
+- a clear spec of metadata(I'll write it in details in the wiki). We extended [json-feed](https://jsonfeed.org/), so we have `license` `wallet` fields now.
+- new protocols such as web3 RSS(developing).
+- a strong community of creators and curators. (I'm trying to build one.)
 
 ## What are the data licenses and their difference with NFT?
 - If you add metadata, there is a `license` field you must fill, we will support all kind of licenses such as [Creative Commons](https://creativecommons.org/) and we will extend Creative Commons.
