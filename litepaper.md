@@ -2,7 +2,7 @@
 
 You can directly read them on https://dweb-search.on.fleek.co/ too.
 
-You can also read my article: [research before the product](https://github.com/anwen/dweb-search/wiki/research-before-the-product)
+You can also read the research article: [Research before the product](https://github.com/anwen/dweb-search/wiki/Research-before-the-product)
 
 ### Motivations and the problems we are solving
 - A lot of webpage/datasets on ipfs&filecoin lack metadata, thus it's not easy for them to be searched and used.
