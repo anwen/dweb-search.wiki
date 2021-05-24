@@ -21,36 +21,29 @@ One month ago, before I start developing Dweb Search(a dweb search engine for IP
 - a strong community of creators and curators. (I'm trying to build one.)
 
 ## What are the data licenses and their difference with NFT?
-- If you add metadata, there is a `license` field you must fill, we will support all kind of licenses such as [Creative Commons](https://creativecommons.org/) and we will extend Creative Commons.
-- For me, NFT is a kind of licence. For example: [(UN)LOCKED: Memories of Wuhan](https://qiwa.re/scale/wuhan/) is an NFT and open-access pdf in IPFS, if you buy the NFT, their license: `NFT Token holders can: • create derivatives of the work (printed editions, translations, etc) • transfer or sell the token with these additions • issue new tokens based on the derivatives`
-- I am also creating a lot of licenses, which extend Creative Commons with incentive mechanism. (Still in survey stage)
+- If you add metadata, there is a `license` field you must fill. We support all kinds of licenses such as [Creative Commons](https://creativecommons.org/). We'll create new license based on Creative Commons.
+- For me, NFT is a kind of licence. For example: [(UN)LOCKED: Memories of Wuhan](https://qiwa.re/scale/wuhan/) is an NFT and open-access pdf in IPFS. If you buy the NFT, their license is `NFT Token holders can: • create derivatives of the work (printed editions, translations, etc) • transfer or sell the token with these additions • issue new tokens based on the derivatives`
 - All data/links in the search engine will have a license. Many of them will have web3 wallet.
 
 ## What do people need?
-- What is in need by Authors and Creators? They need readers and supporters. And?
-- What is in need by explorers/readers/users?  Good articles/works. Good UX. And?
-- What is the most exciting feature?  For me, it is web3-donate and semantic-search. What about others' demands?
+- What is in need by Authors and Creators? They need readers, supporters and rewards.
+- What is in need by explorers/readers/users?  Good articles/works, good UX, easy access to reward their favored works.
+- What is the most exciting feature?  For me, it is the web3-donate and semantic-search.
 
 ## The relationship between dweb search engine and decentralized content communities?
-- We talk a lot with decentralized content communities. We will start with rss and license.
-- Creating a web3 forum(content communities) is still hard for some curators. People still use tools such as discord/clubhouse (they are cool but not cool enough).
-- We are cooperating with a team focus VR-content-community based on mozilla hubs. 
-- We like indie blogs and RSS. We will support and serve more authors. New RSS and [jamstack](https://jamstack.org/) could be better than SNS this time.
-- Some forums are based on [ActivityPub](https://www.w3.org/TR/activitypub/), [ssb](https://scuttlebot.io/), [OrbitDB](https://orbitdb.org/), [dfinity](https://dfinity.org/), some pursuit [webmonetization](https://webmonetization.org/) and [webmention](https://webmention.io/), some are exploring all kinds of web3-donate-button, some are trying to do better on [Decentralized Recommender Systems](https://arxiv.org/abs/1503.01647). We will help discover and co-build what is cool for the future content-conmunities.
+- We communicated a lot with decentralized content communities and we decided to start with rss and license.
+- Creating a web3 forum(content communities) is still not easy for some curators. People are still using tools such as discord/clubhouse.
+- We are cooperating with a team focusing on VR-content-community based on Mozilla hubs. 
+- Indie blogs and RSS are decentralized-concept products so they're cool to me. New RSS and [jamstack](https://jamstack.org/) could be better than SNS this time.
+- Some forums are based on [ActivityPub](https://www.w3.org/TR/activitypub/), [ssb](https://scuttlebot.io/), [OrbitDB](https://orbitdb.org/), [dfinity](https://dfinity.org/), [webmonetization](https://webmonetization.org/) and [webmention](https://webmention.io/), some are exploring all kinds of web3-donate-button, and some are trying to do better on [Decentralized Recommender Systems](https://arxiv.org/abs/1503.01647). We will help discover and co-build what is cool for the future content-conmunities.
 
 ## How does the project relate to filecoin?
-- We tried to find good ways to promote clients add metadata in the dweb search engine we are building, we will make some airdrop for those who help add metadata with the granted tokens.  And if metadata is added, the miner who stores the data maybe will get retrieval rewards from users. The dweb search engine could be a Dapp for [Filecoin Retrieval Market](https://spec.filecoin.io/systems/filecoin_markets/retrieval_market/)
-- We will also add the dweb search engine db dump(jsonl format) to filecoin. Maybe we should apply for [filecoin-plus](http://plus.fil.org/) data-cap.
-- The key point is how to make the dweb search engine(and dweb data) more and more useful and stable. I will try if we can cooperate with the teams in [slingshot](https://slingshot.filecoin.io/). And we are also helping to store data in filecoin for a longer time. [Discussion about maximum sector lifetime extending](https://github.com/filecoin-project/FIPs/issues/54)(My issue about extending deals for more than 5 years, Juan Benet is also in this discussion.)
-- As the filecoin is promoting the usage of [NFT.storage](http://nft.storage/), the search engine will also consider adding Filecoin-NFT in the search result.
-- The search engine has been added deal-related API too, some of the tokens will be used to keep storing data in filecoin. And we will also explore if [webmonetization](https://webmonetization.org/) is suitable.
-
-
-## Recent Advances in Deep Search Engine: An Overview
-This is the title of a paper maybe I will use in the future. The above are some materials I will include.
-### Introduction
-### Related works
-### Recent Advances
+- We tried to find good ways to incentivize clients to add metadata in the dweb search engine we are building, for example, we will make some airdrop reward for those who help add metadata.  And if the metadata is added, the miner who stores the data will get retrieval rewards from users. The dweb search engine could be a Dapp for [Filecoin Retrieval Market](https://spec.filecoin.io/systems/filecoin_markets/retrieval_market/)
+- We will also add the dweb search engine db dump(jsonl format) to filecoin. We'll apply for [filecoin-plus](http://plus.fil.org/) data-cap.
+- The key point is how to make the dweb search engine(and dweb data) more useful and stable. I will try to cooperate with the teams in [slingshot](https://slingshot.filecoin.io/). And we are also helping store data in filecoin for a longer time. [Discussion about maximum sector lifetime extending](https://github.com/filecoin-project/FIPs/issues/54)(My issue about extending deals for more than 5 years, Juan Benet is also in this discussion.)
+- As filecoin is promoting the usage of [NFT.storage](http://nft.storage/), the search engine will also consider adding Filecoin-NFT in the search result.
+- Deal-related API has beed added to the search engine. 
+- Some of the tokens will be used to keep storing data in filecoin. 
 
 ## References
 - I forget a lot of links, I will append them and more links that inspire me.
@@ -72,4 +65,9 @@ This is the title of a paper maybe I will use in the future. The above are some 
 - [Siteless Website Possible? If bittorrent is a fileserver without a server, what about a website without a site?](https://blog.archive.org/2012/10/22/siteless-website-possible-if-bittorrent-is-a-fileserver-without-a-server-what-about-a-website-without-a-site/)
 - [Filecoin Research | Discovering the predicates that enable Filecoin.](https://research.filecoin.io/)
 - [Stanford Seminar - Locking the Web Open--a Call for a New, Decentralized Web](https://www.youtube.com/watch?v=ZUEWC6dUScQ)
-- []()
+
+## Recent Advances in Deep Search Engine: An Overview
+This is the title of a paper maybe I will use in the future. The above are some materials I will include.
+### Introduction
+### Related works
+### Recent Advances
