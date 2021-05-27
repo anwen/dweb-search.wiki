@@ -6,11 +6,70 @@ It is still in design.
 
 basicly we follow https://jsonfeed.org/ , but we add some extention on it. which support all kinds of wallets easily.
 
-Such as:
-
+For example :
 https://dweb-search-api.anwen.cc/search?question=TED
 
+```
+{
+    "id" : "ipfs://Qma6PaNWjN8kEN9zAWehiU6U3TfwheNuQrLf1DtmDYzwCu",
+    "idx" : 961068,
+    "publisher_id" : 1472850,
+    "title" : "MusicNet Dataset",
+    "filetype" : "zip",
+    "license" : "CC0",
+    "summary" : "A curated collection of labeled classical music.",
+    "content_html" : null,
+    "url" : "https://www.kaggle.com/imsparsh/musicnet-dataset",
+    "tags" : [
+        "musicnet",
+        "kaggle",
+        "dataset"
+    ],
+    "authors" : [ ],
+    "deal_ids": [1932526]
+    "data_cid" : "baga6ea4seaqdyutl422jkrk44lxjc4pn6wkkui7p2wcdelom2c645w73qdez6ba",
+    "miner_ids" : [
+        "f010088",
+        "f019362"
+    ]
+}
+```
+
+```
+{
+    id: "ipfs://QmQPNEceZ5Bq1KzES6gVHBdbrvPkGqoCD8qMm8LSzbqEB2",
+    idx: 960942,
+    publisher_id: null,
+    title: "...",
+    filetype: "html",
+    license: "CC-BY-SA",
+    summary: "...",
+    content_html: null,
+    url: "https://matters.news/@askender/关于去中心化内容社区的思考与实验-bafyreihpg6mvxazcwcoon246ama5dxs2c7mt3uqjtclug6wzap7oo7osda",
+    tags: ["..."],
+    authors: [
+        {
+            name: "askender",
+            url: "https://matters.news/@askender",
+            wallet: {
+            likeid: "askender",
+            filecoin: f1xxx
+            }
+        }
+    ],
+    data_cid: null,
+    miner_ids: [ ]
+}
+```
+
+#### This is one of web2-wallet we suppport already:
 https://like.co/in/widget/pay?to=guo-matters&amount=1&remarks=support~ipfs://QmP49v8shDQP4B6TM3Qq3KFQZ3gmhQx6kg3ZCMQJHgzxf2
+
+#### we will support other web3-wallet donation too, such as:
+https://likecoin.on.fleek.co/pay?to=cosmosxxx&amount=1&remarks=support~ipns://Qmyyy # support keplr, ledger 
+ipns://likecoin.anwen.cc/pay?to=cosmosxxx&amount=1&remarks=support~ipns://Qmyyy # same as above
+https://filecoin.on.fleek.co/pay?to=cosmosxxx&amount=1&remarks=support~ipns://Qmyyy # will fork one of the filecoin wallet
+ipns://filecoin.anwen.cc/pay?to=f1xxx&amount=1&remarks=support~ipns://Qmyyy  # same as above
 
 ## new Creative Commons
 - If you add matadata in dweb-search, you could choose a licence called `CC-BY-MustPay`, tell the curators pay for the curation.
