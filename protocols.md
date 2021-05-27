@@ -72,5 +72,5 @@ https://filecoin.on.fleek.co/pay?to=cosmosxxx&amount=1&remarks=support~ipns://Qm
 ipns://filecoin.anwen.cc/pay?to=f1xxx&amount=1&remarks=support~ipns://Qmyyy  # same as above
 
 ## new Creative Commons
-- If you add matadata in dweb-search, you could choose a licence called `CC-BY-MustPay`, tell the curators pay for the curation.
+- If you add matadata in dweb-search, except licences in <https://creativecommons.org/choose/>, you could also choose from many licences such as  `CC-BY-MustPay`, `CC-BY-PleaseDonate`, tell the curators pay for the curation.
 - And more interesting standards will come which using NFT and https://iscn.io/
