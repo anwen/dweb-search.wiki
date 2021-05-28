@@ -78,8 +78,10 @@ ipns://filecoin.anwen.cc/pay?to=f1xxx&amount=1&remarks=support~ipns://Qmyyy  # s
 - And more interesting standards will come which using NFT and https://iscn.io/
 
 
-## new self-descriptive file
+## new self-descriptive file formet
 You can create a dir contain a manifest.json and your file. (and a README.md a thumbnail.jpg if you like)
+then `ipfs add the_dir` to got the_cid and `ipfs dag export the_cid > the_cid.car`
+
 The simplest manifest.json:
 ```
 {
