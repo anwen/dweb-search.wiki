@@ -4,13 +4,13 @@ It is still in design.
 
 ## new RSS/Atom
 
-basicly we follow https://jsonfeed.org/ , but we add some extention on it. which support all kinds of wallets easily.
+- Basicly we follow https://jsonfeed.org/ , but we add some extention on it, which support all kinds of wallets easily.
+- The spec is still in design.
 
 For example:
 https://dweb-search-api.anwen.cc/search?question=TED
 
 
-(still in designing)
 ```
 {
     "id" : "ipfs://Qma6PaNWjN8kEN9zAWehiU6U3TfwheNuQrLf1DtmDYzwCu",
