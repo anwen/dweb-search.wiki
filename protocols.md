@@ -6,9 +6,11 @@ It is still in design.
 
 basicly we follow https://jsonfeed.org/ , but we add some extention on it. which support all kinds of wallets easily.
 
-For example :
+For example:
 https://dweb-search-api.anwen.cc/search?question=TED
 
+
+(still in designing)
 ```
 {
     "id" : "ipfs://Qma6PaNWjN8kEN9zAWehiU6U3TfwheNuQrLf1DtmDYzwCu",
@@ -74,3 +76,20 @@ ipns://filecoin.anwen.cc/pay?to=f1xxx&amount=1&remarks=support~ipns://Qmyyy  # s
 ## new Creative Commons
 - If you add matadata in dweb-search, except licences in <https://creativecommons.org/choose/>, you could also choose from many licences such as  `CC-BY-MustPay`, `CC-BY-PleaseDonate`, tell the curators pay for the curation.
 - And more interesting standards will come which using NFT and https://iscn.io/
+
+
+## new self-descriptive file
+You can create a dir contain a manifest.json and your file. (and a README.md if you like)
+The simplest manifest.json:
+{
+    "title" : "The Title",
+    "filetype" : "such as zip",
+    "license" : "CC-BY-SA(or other licence)",
+    "summary" : "write a simple description",
+    "tags" : [
+        "aaa",
+        "bbb"
+    ]
+}
+
+And we will write the spec of the manifest.json in detail soon.  It will be same as the new RSS/Atom spec.
