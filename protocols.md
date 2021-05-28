@@ -2,7 +2,7 @@ Next generation of RSS, Creative Commons which support Web3 & Dweb would be fun.
 
 It is still in design.
 
-## new RSS/Atom
+## New jsonfeed/RSS/Atom which support web3
 
 - Basicly we follow https://jsonfeed.org/ , but we add some extention on it, which support all kinds of wallets easily.
 - The spec is still in design.
@@ -73,12 +73,12 @@ ipns://likecoin.anwen.cc/pay?to=cosmosxxx&amount=1&remarks=support~ipns://Qmyyy 
 https://filecoin.on.fleek.co/pay?to=cosmosxxx&amount=1&remarks=support~ipns://Qmyyy # will fork one of the filecoin wallet
 ipns://filecoin.anwen.cc/pay?to=f1xxx&amount=1&remarks=support~ipns://Qmyyy  # same as above
 
-## new Creative Commons
+## New licences extend Creative Commons
 - If you add matadata in dweb-search, except licences in <https://creativecommons.org/choose/>, you could also choose from many licences such as  `CC-BY-MustPay`, `CC-BY-PleaseDonate`, tell the curators pay for the curation.
 - And more interesting standards will come which using NFT and https://iscn.io/
 
 
-## new self-descriptive file formet
+## New self-descriptive file-format
 You can create a dir contain a manifest.json and your file. (and a README.md a thumbnail.jpg if you like)
 then `ipfs add the_dir` to got the_cid and `ipfs dag export the_cid > the_cid.car`
 
