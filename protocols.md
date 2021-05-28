@@ -79,8 +79,9 @@ ipns://filecoin.anwen.cc/pay?to=f1xxx&amount=1&remarks=support~ipns://Qmyyy  # s
 
 
 ## new self-descriptive file
-You can create a dir contain a manifest.json and your file. (and a README.md if you like)
+You can create a dir contain a manifest.json and your file. (and a README.md a thumbnail.jpg if you like)
 The simplest manifest.json:
+```
 {
     "title" : "The Title",
     "filetype" : "such as zip",
@@ -91,5 +92,5 @@ The simplest manifest.json:
         "bbb"
     ]
 }
-
-And we will write the spec of the manifest.json in detail soon.  It will be same as the new RSS/Atom spec.
+```
+And we will write the spec of the manifest.json in detail soon.  It will be same(or simpler) as the new RSS/Atom spec.
