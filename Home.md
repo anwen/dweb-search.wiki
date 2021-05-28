@@ -1,4 +1,4 @@
-Welcome to the Dweb-Search(Dweb Search - A decentralized Search Engine for IPFS and Filecoin) wiki!
+Welcome to the Dweb-Search (A decentralized Search Engine for IPFS and Filecoin) wiki!
 
 
 You can directly try the alpha version of Dweb-Search: https://dweb-search.on.fleek.co/ .
