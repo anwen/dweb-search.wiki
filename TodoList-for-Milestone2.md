@@ -11,3 +11,4 @@
 - ipns-did
 - web3-rss spec
 - web3-CC spec
+- indie-blog community/discord
