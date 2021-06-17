@@ -13,3 +13,16 @@
 ## frontend
 - https://gridsome.org/
 
+## other specs
+- https://www.jsonfeed.org/
+- https://rss3.io/
+
+## other Decentralized Search Engine
+- http://ipfs-search.com/
+- https://www.ipse.io/
+- https://presearch.org/ search html 
+- https://cyber.page/
+- boogle
+
+
+
