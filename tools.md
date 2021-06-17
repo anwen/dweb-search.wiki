@@ -25,5 +25,13 @@
 - https://cyber.page/
 - boogle
 
+## others
+- https://github.com/jdorfman/awesome-json-datasets
+- https://data.world/
+- https://json-datasets.zeef.com/jdorfman
+- https://paperswithcode.com/dataset/reddit
+
+
+
 
 
