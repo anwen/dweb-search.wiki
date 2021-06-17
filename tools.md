@@ -19,6 +19,7 @@
 
 ## other Decentralized Search Engine
 - http://ipfs-search.com/
+- https://api.ipfs-search.com/v1/metadata/QmcDCte64xtxqTVzdWnT5MG9yi3dFsNuLZjAyess4RJFWc
 - https://www.ipse.io/
 - https://presearch.org/ search html 
 - https://cyber.page/
