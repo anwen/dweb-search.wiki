@@ -30,6 +30,7 @@ ipfs add -r metadata
 
 
 ## Metadata Spec(draft schema v0.1): A example of metadata.json
+```
 {
     "name": "No time to explain!",
     "description": "I said there was no time to explain, and I stand by that.",
@@ -50,5 +51,6 @@ ipfs add -r metadata
     "asset_type": "text/html",
     "asset_size_in_bytes": 11915,
 }
+```
 
 The raw design is: https://github.com/anwen/dweb-search/wiki/protocols , which is based on RSS&jsonfeed.
