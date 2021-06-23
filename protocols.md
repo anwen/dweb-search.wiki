@@ -96,3 +96,12 @@ The simplest manifest.json:
 }
 ```
 And we will write the spec of the manifest.json in detail soon.  It will be same(or simpler) as the new RSS/Atom spec.
+
+
+
+
+## refs
+- https://docs.ipfs.io/how-to/best-practices-for-nft-data/#metadata
+- https://eips.ethereum.org/EIPS/eip-721
+- https://medium.com/blockchain-manchester/erc-721-metadata-standards-and-ipfs-94b01fea2a89
+- ipns://filecoin.io/blog/posts/opensea-decentralizes-and-persists-nft-storage-with-ipfs-and-filecoin/
