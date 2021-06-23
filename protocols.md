@@ -1,6 +1,9 @@
 Next generation of RSS, Creative Commons which support Web3 & Dweb would be fun.
 
-It is still in design.
+A new version based on ERC721 Metadata JSON Schema: https://github.com/anwen/dweb-search/wiki/A-proposal-for-metadata-which-support-NFT-and-other-kinds-of-non-fungible-assets 
+
+
+This is still in design.
 
 ## New jsonfeed/RSS/Atom which support web3
 
@@ -96,8 +99,6 @@ The simplest manifest.json:
 }
 ```
 And we will write the spec of the manifest.json in detail soon.  It will be same(or simpler) as the new RSS/Atom spec.
-
-
 
 
 ## refs
