@@ -65,6 +65,8 @@ One month ago, before I start developing Dweb Search(a dweb search engine for IP
 - [Siteless Website Possible? If bittorrent is a fileserver without a server, what about a website without a site?](https://blog.archive.org/2012/10/22/siteless-website-possible-if-bittorrent-is-a-fileserver-without-a-server-what-about-a-website-without-a-site/)
 - [Filecoin Research | Discovering the predicates that enable Filecoin.](https://research.filecoin.io/)
 - [Stanford Seminar - Locking the Web Open--a Call for a New, Decentralized Web](https://www.youtube.com/watch?v=ZUEWC6dUScQ)
+- [Crawling the IPFS Network](http://dl.ifip.org/db/conf/networking/networking2020/1570644207.pdf)
+
 
 ## Recent Advances in Deep Search Engine: An Overview
 This is the title of a paper maybe I will use in the future. The above are some materials I will include.
