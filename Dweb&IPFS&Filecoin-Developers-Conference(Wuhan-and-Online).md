@@ -1,5 +1,5 @@
 ## Time
-- 2021.08.01 the first meeting (happened in Wuhan)
+- 2021.08.01 the first meeting (happened in Wuhan, 5 people talked for 5 hours. And many interesting discussion happened in Discord, at least 10 people joined.) 
 - 2021 October 18 - October 22  (maybe October 20 for offline part at Wuhan)
 
 ## Our Discord
@@ -13,3 +13,4 @@
 - More plan of Dweb Lab
 - Celebrate the 1st year of Filecoin
 - And much more fun activities in the Conference will announced...
+
