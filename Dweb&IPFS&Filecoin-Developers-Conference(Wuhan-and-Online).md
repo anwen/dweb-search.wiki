@@ -20,3 +20,4 @@
 - Events will be publicly posted
 - For offline part, compliant with all local COVID-19 restrictions and guidance
 - Not focused on investment, price, or token sales
+- If you are interested in a more open and decentralized world or the event or the future of the intetnet, you are welcome
